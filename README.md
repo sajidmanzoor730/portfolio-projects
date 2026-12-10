@@ -35,3 +35,7 @@ For Data Analyst applications, these are the projects I want recruiters to revie
 > CRM datasets are synthetic and use reserved `.example` email addresses. NYC 311 results are based on a dated public-data extract documented in that project; refresh the extract before treating the figures as current. No real customer or employer data is included.
 
 Built by Sajid Manzoor
+
+## Reproducing project outputs
+
+Use the individual project README and its stated dataset provenance before comparing results. Keep generated outputs separate from source inputs and note any differences between standalone repositories and the copies here.
