@@ -39,3 +39,5 @@ Built by Sajid Manzoor
 ## Reproducing project outputs
 
 Use the individual project README and its stated dataset provenance before comparing results. Keep generated outputs separate from source inputs and note any differences between standalone repositories and the copies here.
+
+**Verification checklist:** Verify project links and reproducible setup instructions; label unmeasured performance targets as targets, not results.
