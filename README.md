@@ -40,4 +40,4 @@ Built by Sajid Manzoor
 
 Use the individual project README and its stated dataset provenance before comparing results. Keep generated outputs separate from source inputs and note any differences between standalone repositories and the copies here.
 
-**Verification checklist:** Verify project links and reproducible setup instructions; label unmeasured performance targets as targets, not results.
+**How to verify:** When a project appears here and in a standalone repository, use the standalone README for current setup and verification and cite the revision used for the comparison. Use this repository as the project index, not as a substitute for the project’s current evidence.
